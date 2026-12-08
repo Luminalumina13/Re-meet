@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { festiveScript } from "@/lib/festive";
 import { Manrope } from "next/font/google";
 import "./globals.css";
 import { I18nProvider } from "@/lib/i18n";
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="uk" className={`${manrope.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: festiveScript }} />
       </head>
       <body className="min-h-full flex flex-col">
         <I18nProvider>

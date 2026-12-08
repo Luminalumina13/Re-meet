@@ -1,5 +1,6 @@
 "use client";
 
+import { Snow } from "@/components/festive/Snow";
 import { HeroEntries, Highlights } from "@/components/home/Landing";
 import { HowLink } from "@/components/info/HowLink";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -281,7 +282,12 @@ export function SearchPage() {
     <div className="mx-auto max-w-6xl px-4">
       <section className="hero-glow pb-8 pt-10 sm:pt-14">
         <p className="mb-3 text-sm font-semibold tracking-wide text-accent-text">{t.brand.slogan}</p>
-        <h1 className="max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">{t.search.title}</h1>
+        <Snow />
+        <p className="ny-badge festive-only">❄ {t.festive.badge}</p>
+        <h1 className="max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
+          <span className="festive-hide">{t.search.title}</span>
+          <span className="festive-only">{t.festive.title}</span>
+        </h1>
         <p className="mt-3 max-w-xl text-ink-2">{t.search.subtitle}</p>
         <HeroEntries />
       </section>
