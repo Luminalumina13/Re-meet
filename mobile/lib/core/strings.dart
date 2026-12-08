@@ -185,7 +185,7 @@ const _uk = <String, String>{
   'about': 'Про застосунок',
   'version': 'Версія',
   'server': 'Сервер',
-  'rights': '© 2026 ФОП Павленко С. С. Усі права захищено.',
+  'rights': '© 2026 Knoways (ФОП Павленко С. С.). Усі права захищено.',
   'pricesNote': 'Ціни орієнтовні: остаточну ціну видно на сайті продавця перед оплатою.',
 };
 
@@ -345,6 +345,6 @@ const _en = <String, String>{
   'about': 'About',
   'version': 'Version',
   'server': 'Server',
-  'rights': '© 2026 Svitlana Pavlenko, sole proprietor. All rights reserved.',
+  'rights': '© 2026 Knoways (sole proprietor Svitlana Pavlenko). All rights reserved.',
   'pricesNote': 'Prices are indicative: the final price is shown on the seller’s site before you pay.',
 };

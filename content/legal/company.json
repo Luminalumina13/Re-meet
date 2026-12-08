@@ -1,14 +1,18 @@
 {
+  "brand": "Knoways",
+  "brandSite": "https://knoways.net",
   "name": "ФОП Павленко Світлана Сергіївна",
-  "nameEn": "Sole proprietor Svitlana Pavlenko (ФОП Павленко Світлана Сергіївна)",
-  "edrpou": "3154407742",
-  "address": "03189 Київ, вул. Г. Гуляницького, 35в, кв. 26",
+  "nameDat": "ФОП Павленко Світлані Сергіївні",
+  "nameEn": "sole proprietor (FOP) Svitlana Serhiivna Pavlenko",
+  "rnokpp": "3154407742",
+  "address": "м. Дніпро, Україна",
+  "addressEn": "Dnipro, Ukraine",
   "email": "svitlana.pavlenko13@gmail.com",
   "site": "https://remeeet.com",
-  "version": "1.2",
+  "version": "1.3",
   "effective": {
-    "uk": "24 листопада 2026 р.",
-    "en": "24 November 2026"
+    "uk": "8 грудня 2026 р.",
+    "en": "8 December 2026"
   },
   "year": "2026"
 }

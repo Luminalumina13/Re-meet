@@ -8,7 +8,11 @@ export type LegalLang = "uk" | "en";
 interface Company {
   name: string;
   nameEn: string;
-  edrpou: string;
+  rnokpp: string;
+  brand: string;
+  brandSite: string;
+  nameDat: string;
+  addressEn: string;
   address: string;
   email: string;
   site: string;

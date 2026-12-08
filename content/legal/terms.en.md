@@ -4,7 +4,7 @@ Re:meeet service · Public offer · Version {{version}} · Effective: {{effectiv
 
 ## 1. General
 
-These Terms of Use (the “Terms”) govern the use of the Re:meeet service (the “Service”), which is owned by {{nameEn}} (tax ID (RNOKPP) {{edrpou}}, address: {{address}}; “the Company”, “we”).
+These Terms of Use (the “Terms”) govern the use of the Re:meeet service (the “Service”), which is owned by the company {{brand}} ([knoways.net]({{brandSite}})), which belongs to {{nameEn}} (tax ID (RNOKPP) {{rnokpp}}, {{addressEn}}; “the Company”, “we”).
 
 These Terms are a public offer to enter into an agreement on the use of the Service on the terms set out here. You accept them when you start using the Service: open its pages, run a search, create a tracker or connect the Telegram bot. If you do not agree with the Terms, do not use the Service.
 
@@ -41,7 +41,7 @@ We try to check trackers regularly but do not guarantee that notifications are t
 
 ## 7. Intellectual property
 
-All rights in the Service belong to {{nameEn}} or its licensors and are protected by the laws of Ukraine and international treaties. This includes the software and source code, design, interface, texts, graphics, the selection and arrangement of data, the trademark and name “Re:meeet”, the logo and the brand style.
+All rights in the Service belong to {{nameEn}} ({{brand}}) or her licensors and are protected by the laws of Ukraine and international treaties. This includes the software and source code, design, interface, texts, graphics, the selection and arrangement of data, the trademark and name “Re:meeet”, the logo and the brand style.
 
 We grant you a limited, non-exclusive, non-transferable, revocable licence to use the Service for personal, non-commercial purposes on these Terms. No rights not expressly granted here are transferred. Using the name, logo or materials of the Service without our written consent is prohibited.
 
@@ -77,6 +77,6 @@ These Terms are governed by the laws of Ukraine. We try to resolve disputes by n
 
 ## 14. Details and contacts
 
-{{nameEn}}, tax ID (RNOKPP) {{edrpou}}, {{address}}. Email: {{email}}. Website: {{site}}.
+{{brand}} ([knoways.net]({{brandSite}})), {{nameEn}}, tax ID (RNOKPP) {{rnokpp}}, {{addressEn}}. Email: {{email}}. Service website: {{site}}.
 
-© {{year}} {{nameEn}}. All rights reserved.
+© {{year}} {{brand}} ({{nameEn}}). All rights reserved.
