@@ -1,6 +1,6 @@
 # Re:meeet Mobile
 
-Мобільний застосунок Re:meeet для **iOS** і **Android** на Flutter. Права належать ФОП Павленко Світлані Сергіївні. Застосунок ходить у те саме API, що й веб (`/api/search`, `/api/explore`, `/api/meetup`, `/api/flex`, `/api/watches`), тож бекенд має бути запущений і доступний із пристрою.
+Мобільний застосунок Re:meeet для **iOS** і **Android** на Flutter. Права належать компанії Knoways (knoways.net), що належить ФОП Павленко Світлані Сергіївні. Застосунок ходить у те саме API, що й веб (`/api/search`, `/api/explore`, `/api/meetup`, `/api/flex`, `/api/watches`), тож бекенд має бути запущений і доступний із пристрою.
 
 **Стек:** Flutter 3.47 / Dart 3.13, Riverpod 3, go_router, dio, shared_preferences, url_launcher, share_plus. Стек збігається з TrackBox24, окрім кодогенерації: тут моделі прості Dart-класи без `build_runner`.
 

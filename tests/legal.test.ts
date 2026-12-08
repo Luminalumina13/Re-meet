@@ -51,6 +51,7 @@ describe("legal documents", () => {
         const text = loadLegalSource(doc, lang);
         expect(text).toContain("Knoways ([knoways.net](https://knoways.net))");
         expect(text).toContain("3154407742");
+        expect(text).toContain("contact@knoways.net");
         expect(text).toContain(lang === "uk" ? "м. Дніпро, Україна" : "Dnipro, Ukraine");
       }
     }
