@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Smart weekend flight search and multi-city friend meetup planner",
-  "author": "Svitlana Pavlenko",
+  "author": "Knoways <contact@knoways.net> (https://knoways.net)",
   "license": "UNLICENSED",
   "scripts": {
     "dev": "next dev",

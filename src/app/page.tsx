@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { SearchPage } from "@/components/search/SearchPage";
 import { siteUrl } from "./sitemap";
+import { loadCompany } from "@/lib/legal/load";
+
+const company = loadCompany();
 
 // Structured data for search engines: the brand, the site and the app.
 const jsonLd = [
@@ -11,6 +14,8 @@ const jsonLd = [
     name: "Re:meeet",
     url: siteUrl,
     logo: `${siteUrl}/icon-512.png`,
+    email: company.email,
+    parentOrganization: { "@type": "Organization", name: company.brand, url: company.brandSite, email: company.email },
   },
   {
     "@context": "https://schema.org",
