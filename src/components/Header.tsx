@@ -2,12 +2,15 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Moon, Sun } from "lucide-react";
+import { Moon, Snowflake, Sun } from "lucide-react";
 import { useSyncExternalStore } from "react";
 import { usePref } from "@/lib/prefs";
 import { useI18n } from "@/lib/i18n";
 import { cx } from "@/lib/format";
 import { LogoMark } from "@/components/LogoMark";
+import { Garland } from "@/components/festive/Garland";
+import { LogoSnowflake } from "@/components/festive/Snow";
+import { useFestive } from "@/components/festive/useFestive";
 
 /** The three "e" of Re:meeet are the brand's extra time together: amber, blue, teal. */
 export function Wordmark({ className }: { className?: string }) {
@@ -24,7 +27,10 @@ export function Logo({ className }: { className?: string }) {
   return (
     <span className={cx("inline-flex items-center gap-2.5", className)}>
       {/* Three streams (blue, yellow, green) converge on a star: people from different places meeting */}
-      <LogoMark size={46} />
+      <span className="ny-logo">
+        <LogoMark size={46} />
+        <LogoSnowflake size={46} />
+      </span>
       <Wordmark className="text-xl" />
     </span>
   );
@@ -41,6 +47,7 @@ export function Header() {
     () => "light" as const,
   );
   const theme = applied;
+  const festive = useFestive();
 
   const toggleTheme = () => {
     const next = theme === "dark" ? "light" : "dark";
@@ -84,11 +91,24 @@ export function Header() {
           >
             {lang === "uk" ? t.lang.en : t.lang.uk}
           </button>
+          {festive.available && (
+            <button
+              type="button"
+              onClick={festive.toggle}
+              className={cx("h-8 w-8 rounded-lg hover:bg-surface-2 inline-flex items-center justify-center", festive.on ? "text-accent-text" : "text-ink-3")}
+              aria-label={festive.on ? t.festive.off : t.festive.on}
+              aria-pressed={festive.on}
+              title={festive.on ? t.festive.off : t.festive.on}
+            >
+              <Snowflake className="h-4 w-4" />
+            </button>
+          )}
           <button type="button" onClick={toggleTheme} className="h-8 w-8 rounded-lg text-ink-2 hover:bg-surface-2 inline-flex items-center justify-center" aria-label={theme === "dark" ? t.theme.light : t.theme.dark}>
             {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
         </div>
       </div>
+      {festive.available && <Garland />}
     </header>
   );
 }

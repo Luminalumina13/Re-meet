@@ -100,6 +100,10 @@ Not covered: AdSense for visitors from the EEA, the UK and Switzerland requires 
 
 The current look is the *Sun* palette (slate neutrals, sunny yellow accent). All the candidates we compared, with hex codes, comparison pages and a preview tool, are archived in [`docs/palettes`](docs/palettes/README.md).
 
+## New Year decorations
+
+From 8 December to 14 January (visitor's local time) the site wears New Year decorations: a garland of lights hanging in swags under the header, light snow behind the home hero, a snowflake in place of the logo's star, a snow-blue (light) or night-blue (dark) background, and the home title «Зустрінь Новий рік з тими, кого давно не бачив». A snowflake button in the header turns them off (saved in `localStorage.festive`). With reduced motion the lights do not blink and there is no snow. An inline script sets `<html data-festive="ny">` before paint; all the styling hangs off that attribute (`globals.css`, `components/festive`), dates are in `src/lib/festive.ts`. To preview outside the season open any page with `?festive=on` (`?festive=off` returns to normal).
+
 ## Flight sources
 
 Out of the box the app queries three sources in parallel, with **no API keys**:

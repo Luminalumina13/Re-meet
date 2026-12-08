@@ -42,6 +42,12 @@ export const en: Dict = {
   },
   nav: { search: "Search", explore: "Anywhere", meetup: "Meetup", watches: "Tracking" },
   theme: { light: "Light theme", dark: "Dark theme" },
+  festive: {
+    badge: "New Year meetups",
+    title: "See in the New Year with people you haven’t seen in ages",
+    on: "Turn on New Year decorations",
+    off: "Turn off New Year decorations",
+  },
   lang: { uk: "UA", en: "EN" },
   common: {
     search: "Search",

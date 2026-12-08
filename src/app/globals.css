@@ -211,3 +211,146 @@ input[type="date"] {
 input[type="date"]::-webkit-date-and-time-value {
   text-align: left;
 }
+
+/* ---- New Year decorations (components/festive, lib/festive.ts): on while <html data-festive="ny"> ---- */
+:root[data-festive="ny"] {
+  --bg: #eaf2fb;
+  --surface-2: #dfe9f5;
+  --border: #d3deec;
+  --ny-wire: #a9b4c6;
+  --ny-cap: #8a96ab;
+  --ny-snow: #9fb8d8;
+}
+:root[data-festive="ny"][data-theme="dark"] {
+  --bg: #081026;
+  --surface: #101b36;
+  --surface-2: #16244a;
+  --border: #24345e;
+  --ny-wire: #55658c;
+  --ny-cap: #6b7aa3;
+  --ny-snow: #ffffff;
+}
+.ny-garland,
+.ny-snow,
+.ny-flake,
+.festive-only {
+  display: none;
+}
+:root[data-festive="ny"] .festive-hide {
+  display: none;
+}
+:root[data-festive="ny"] .festive-only {
+  display: revert;
+}
+:root[data-festive="ny"] .ny-garland {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  margin-top: -3px;
+  height: 44px;
+  pointer-events: none;
+}
+.ny-garland svg {
+  overflow: visible;
+}
+.ny-wire {
+  stroke: var(--ny-wire);
+}
+.ny-cap {
+  fill: var(--ny-cap);
+}
+.ny-bulb {
+  animation: ny-blink 2.4s ease-in-out infinite;
+}
+.ny-b1 {
+  fill: #ffae00;
+  filter: drop-shadow(0 0 4px #ffae00);
+}
+.ny-b2 {
+  fill: #6f70ff;
+  filter: drop-shadow(0 0 4px #6f70ff);
+}
+.ny-b3 {
+  fill: #1fd0bf;
+  filter: drop-shadow(0 0 4px #1fd0bf);
+}
+/* the logo's star gives way to a snowflake */
+.ny-logo {
+  position: relative;
+  display: inline-flex;
+}
+:root[data-festive="ny"] .ny-logo > svg:first-child > path:last-of-type {
+  visibility: hidden;
+}
+:root[data-festive="ny"] .ny-flake {
+  display: block;
+  position: absolute;
+  inset: 0;
+  animation: ny-glow 3s ease-in-out infinite;
+}
+/* snow falls behind the hero text only */
+:root[data-festive="ny"] .ny-snow {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ny-snow i {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background: var(--ny-snow);
+  animation: ny-fall linear infinite;
+}
+@keyframes ny-fall {
+  from {
+    transform: translateY(-20px);
+  }
+  to {
+    transform: translateY(520px);
+  }
+}
+@keyframes ny-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+@keyframes ny-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 1px #ffae00);
+  }
+  50% {
+    filter: drop-shadow(0 0 5px #ffae00);
+  }
+}
+.ny-badge {
+  margin-bottom: 0.75rem;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+:root[data-festive="ny"] .ny-badge.festive-only {
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ny-bulb,
+  .ny-flake {
+    animation: none !important;
+  }
+  :root[data-festive="ny"] .ny-snow {
+    display: none;
+  }
+}
