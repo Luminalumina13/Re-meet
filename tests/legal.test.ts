@@ -46,6 +46,14 @@ describe("legal documents", () => {
       expect(loadLegalSource(doc, "uk")).toContain("ФОП Павленко Світлана Сергіївна");
       expect(loadLegalSource(doc, "en")).toContain("Pavlenko");
     }
+    for (const doc of DOCS) {
+      for (const lang of LANGS) {
+        const text = loadLegalSource(doc, lang);
+        expect(text).toContain("Knoways ([knoways.net](https://knoways.net))");
+        expect(text).toContain("3154407742");
+        expect(text).toContain(lang === "uk" ? "м. Дніпро, Україна" : "Dnipro, Ukraine");
+      }
+    }
     expect(loadLegalSource("terms", "uk")).toContain("Усі права захищено");
     expect(loadLegalSource("terms", "en")).toContain("All rights reserved");
   });
