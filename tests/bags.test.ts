@@ -39,17 +39,17 @@ const fare = (provider: string, amount: number, baggage?: Itinerary["baggage"]) 
   ({ id: provider, provider, providerName: provider, legs: [{ from: "RMO", to: "VLC", departUtc: "2026-12-22T19:50:00Z", arriveUtc: "2026-12-22T23:45:00Z", segments: [{ carrier: "W4", flightNumber: "3982", departUtc: "2026-12-22T19:50:00Z" }] }], price: { amount, currency: "EUR" }, signature: "s", baggage }) as unknown as Itinerary;
 
 describe("comparing fares with and without bags", () => {
-  const bare = fare("ryanair", 202);
+  const bare = fare("lastminute", 202);
   const withBag = fare("kiwi", 357, { personalItem: 1, cabinBag: 1, checkedBag: 0 });
 
   it("the offer that includes the bags leads, the bare fare is listed as also on", () => {
     const [one] = dedupe([bare, withBag], { cabin: 1 });
     expect(one.provider).toBe("kiwi");
-    expect(one.otherOffers?.[0]).toMatchObject({ provider: "ryanair", baggage: undefined });
+    expect(one.otherOffers?.[0]).toMatchObject({ provider: "lastminute", baggage: undefined });
   });
 
   it("without bags the cheapest leads as before", () => {
-    expect(dedupe([bare, withBag])[0].provider).toBe("ryanair");
+    expect(dedupe([bare, withBag])[0].provider).toBe("lastminute");
   });
 
   it("picks bag-priced fares when any source quoted them", () => {

@@ -110,7 +110,7 @@ describe("legal documents", () => {
     expect(text).toContain("Google Analytics");
     expect(text).toContain("Google AdSense");
     expect(text).toMatch(/Friends' names are not sent/);
-    for (const name of ["Kiwi.com", "lastminute.com", "Ryanair", "Telegram"]) expect(text).toContain(name);
+    for (const name of ["Kiwi.com", "lastminute.com", "Telegram"]) expect(text).toContain(name);
     expect(text).toMatch(/up to 10 minutes/);
     expect(text).toMatch(/Ukrainian Parliament Commissioner for Human Rights/);
     const terms = loadLegalSource("terms", "en");

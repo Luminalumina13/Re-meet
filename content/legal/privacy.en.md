@@ -69,7 +69,7 @@ To keep automated programs from using the search (they use up the ticket service
 
 ## 5. Who receives data
 
-- **Flight data providers.** To find offers we send the route, dates, number of travellers and cabin to services such as Kiwi.com, lastminute.com and Ryanair, and, where configured, Duffel and Amadeus. Names and contact details are not sent to them. These companies then act under their own policies.
+- **Flight data providers.** To find offers we send the route, dates, number of travellers and cabin to services such as Kiwi.com and lastminute.com, and, where configured, Duffel and Amadeus. Names and contact details are not sent to them. These companies then act under their own policies.
 - **Telegram**, if you connected the bot (to deliver messages) or sent a question through the form (the message reaches us in Telegram).
 - **Cloudflare, Inc.** (the Turnstile check on the question form and in search): receives your IP address and technical browser data to determine that a person is using the site, and processes them under its own policy (https://www.cloudflare.com/privacypolicy/).
 - **Infrastructure providers** (hosting, network) that process data on our behalf.

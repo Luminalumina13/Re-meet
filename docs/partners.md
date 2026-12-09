@@ -58,7 +58,7 @@
 
 ### Ryanair у нашому коді
 
-`src/lib/providers/ryanair.ts` використовує публічний endpoint fare-finder, який сам сайт ryanair.com застосовує для календарів цін. Це не офіційний API. Умови сайту Ryanair обмежують автоматичне використання третіми сторонами (є й у коментарі в коді, `README.md`, `docs/legal/README.md`). **Для публічного запуску потрібна угода з Ryanair або вимкнення конектора** (`RYANAIR_ENABLED=0`), тоді його рейси доступні через Kiwi.
+Прямий конектор до Ryanair (публічний endpoint fare-finder з ryanair.com, не офіційний API) прибрано у грудні 2026: умови сайту Ryanair забороняють автоматичне використання, а офіційний доступ можливий лише через програму «Approved OTA» і схвалених агрегаторів (Atlas, Paxport, DerbySoft, Travelfusion) за значну плату. Рейси Ryanair надходять через Kiwi.com і lastminute.com, які є схваленими партнерами Ryanair.
 
 ## Висновки для Re:meeet
 
