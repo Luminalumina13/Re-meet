@@ -94,7 +94,7 @@ export const en: Dict = {
     reset: "Reset",
     alsoOn: "Also on",
     showMore: "Show more",
-    polling: "Querying Kiwi.com, lastminute.com and Ryanair. A search for several friends can take up to half a minute.",
+    polling: "Querying Kiwi.com and lastminute.com. A search for several friends can take up to half a minute.",
     airlines: "Airlines",
     onlyAirlines: "Show only the selected",
     allAirlines: "All",

@@ -114,7 +114,7 @@ export const howto: Record<Lang, HowToContent> = {
       lead: "Відповіді на те, що нас запитують найчастіше. Не знайшли своє? Напишіть нам нижче.",
       items: [
         { q: "Ви продаєте квитки?", a: "Ні. Ми збираємо пропозиції з кількох джерел і показуємо їх разом. Купуєте ви на сайті продавця, куди веде кнопка «Відкрити»." },
-        { q: "Звідки беруться ціни й рейси?", a: "Ми запитуємо кілька сервісів одночасно: Kiwi.com, lastminute.com і напряму Ryanair. Однакові перельоти з різних джерел зводимо в одну картку й показуємо найнижчу ціну та ціни інших сайтів для порівняння." },
+        { q: "Звідки беруться ціни й рейси?", a: "Ми запитуємо кілька сервісів одночасно: Kiwi.com і lastminute.com. Однакові перельоти з різних джерел зводимо в одну картку й показуємо найнижчу ціну та ціни інших сайтів для порівняння." },
         { q: "Чому на сайті продавця ціна інша?", a: "Ціни на квитки змінюються швидко, а ми на кілька хвилин зберігаємо відповіді, щоб пошук працював швидко. Перед купівлею перевіряйте ціну на сайті продавця." },
         { q: "Скільки це коштує?", a: "Користуватись Re:meeet безкоштовно. Сервіс підтримує реклама." },
         { q: "Чи потрібна реєстрація?", a: "Ні, акаунта немає. Достатньо відкрити сайт." },
@@ -223,7 +223,7 @@ export const howto: Record<Lang, HowToContent> = {
       lead: "Answers to what we get asked most. Can’t find yours? Write to us below.",
       items: [
         { q: "Do you sell tickets?", a: "No. We collect offers from several sources and show them together. You buy on the seller’s site, where the “Open” button takes you." },
-        { q: "Where do prices and flights come from?", a: "We query several services at once: Kiwi.com, lastminute.com and Ryanair directly. The same flight from different sources becomes one card with the lowest price and the other sites’ prices for comparison." },
+        { q: "Where do prices and flights come from?", a: "We query several services at once: Kiwi.com and lastminute.com. The same flight from different sources becomes one card with the lowest price and the other sites’ prices for comparison." },
         { q: "Why is the price on the seller’s site different?", a: "Ticket prices change quickly, and we keep answers for a few minutes so searches stay fast. Always check the price on the seller’s site before you buy." },
         { q: "How much does it cost?", a: "Re:meeet is free to use. The service is supported by ads." },
         { q: "Do I need to sign up?", a: "No, there are no accounts. Just open the site." },

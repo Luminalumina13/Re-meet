@@ -92,7 +92,7 @@ export const uk = {
     reset: "Скинути",
     alsoOn: "Також",
     showMore: "Показати ще",
-    polling: "Опитуємо Kiwi.com, lastminute.com і Ryanair. Пошук для кількох друзів може тривати до пів хвилини.",
+    polling: "Опитуємо Kiwi.com і lastminute.com. Пошук для кількох друзів може тривати до пів хвилини.",
     airlines: "Авіакомпанії",
     onlyAirlines: "Показати лише вибрані",
     allAirlines: "Усі",
