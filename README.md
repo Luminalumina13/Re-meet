@@ -121,7 +121,7 @@ Optional sources that need keys:
 
 | Source | Id | Variables | Status (Nov 2026) |
 |---|---|---|---|
-| Duffel | `duffel` | `DUFFEL_ACCESS_TOKEN` | Open sign-up; test tokens only return the fictional "Duffel Airways", live tokens need account verification |
+| Duffel | `duffel` | `DUFFEL_ACCESS_TOKEN` | Open sign-up; test tokens only return the fictional "Duffel Airways", live tokens need account verification. Not used on remeeet.com, so the footer and privacy policy do not name it (same for Amadeus); add them back there if you configure a key |
 | Kiwi.com Tequila | `kiwi-tequila` | `KIWI_API_KEY` | Invite-only since 2024 |
 | Amadeus | `amadeus` | `AMADEUS_CLIENT_ID`, `AMADEUS_CLIENT_SECRET` | Self-Service portal closed on 17 July 2026; Enterprise contracts only |
 

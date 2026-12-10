@@ -32,7 +32,7 @@ export function Footer() {
           © {new Date().getFullYear()} {company}. {t.legal.rights}
         </span>
       </div>
-      <p>Re:meeet · Make time together last longer · Kiwi.com · lastminute.com · Duffel</p>
+      <p>Re:meeet · Make time together last longer · Kiwi.com · lastminute.com</p>
     </footer>
   );
 }
